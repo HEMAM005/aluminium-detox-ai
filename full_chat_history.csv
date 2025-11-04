@@ -1,0 +1,12 @@
+Timestamp,User_Message,AI_Reply
+2025-09-08 15:47:02,hi,"Please provide Aluminium %, Particle Size, and Moisture in your message."
+2025-09-08 15:47:32,"13.6,0.6,4","Please provide Aluminium %, Particle Size, and Moisture in your message."
+2025-09-08 15:48:26,"13.6,0.6,4","Please provide Aluminium %, Particle Size, and Moisture in your message."
+2025-09-08 15:48:36,aluminium 13.6 particle 0.6 moisture 4,"Predicted Dross: White
+Predicted Detox Process: Remelt"
+2025-09-08 15:52:00,"13.6,0.6,4","Predicted Dross: White
+Predicted Detox Process: Remelt"
+2025-09-08 15:55:44,"13.6,0.6,4","Predicted Dross: White
+Predicted Detox Process: Remelt"
+2025-09-08 15:59:10,"15.5,0.2,6","Predicted Dross: White
+Predicted Detox Process: Mechanical"
